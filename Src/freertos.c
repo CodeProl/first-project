@@ -122,7 +122,6 @@ void Led_ControlTask(void *argument)
 	  vTaskDelayUntil(&xLastWakeTime, pdMS_TO_TICKS(1000));
 	  HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
 	  //HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, GPIO_PIN_SET);
-	  //HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, GPIO_PIN_SET);
     //osDelay(1);
   }
   /* USER CODE END Led_ControlTask */
